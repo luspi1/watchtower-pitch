@@ -1,12 +1,87 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f4e9"><title>WatchTower — зимний выпуск</title>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#092d23"><title>WatchTower — зимний выпуск</title>
 <style>
 :root{--ink:#083e2d;--paper:#f5f4e9;--pink:#ff8db4;--green:#21a038;--rule:#9cae9c}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.45 'Segoe UI',Arial,sans-serif}main{max-width:1740px;margin:auto;padding:0 clamp(20px,4.5vw,82px)}header,footer,.nav,.brand,.season,.folio{display:flex;align-items:center}header,footer{justify-content:space-between;gap:12px}header{min-height:74px;border-bottom:2px solid}.brand{gap:11px;font:bold 22px/1 Georgia,serif}.mark{font:36px/1 Georgia;color:var(--green)}.season,.label,.folio,.tag,button{font:600 .85rem/1.4 Consolas,'Courier New',monospace}.season{gap:12px}.season i{width:30px;height:7px;background:repeating-linear-gradient(130deg,var(--green) 0 3px,transparent 3px 6px)}section{min-height:calc(100svh - 153px);padding:clamp(24px,4vh,58px) 0;display:grid;align-content:center;gap:25px}section[hidden]{display:none}.cover{grid-template-columns:1.04fr 1fr;align-items:center;gap:4vw}.label{letter-spacing:.065em;text-transform:uppercase}.tag{display:inline-block;background:var(--pink);padding:5px 11px;transform:rotate(-2deg)}h1,h2,h3,p,figure{margin:0}h1{font:normal clamp(80px,9vw,175px)/.79 Georgia,serif;letter-spacing:-.08em;margin:28px 0}h1 em{font-weight:normal}.lede{max-width:30em;font-size:clamp(18px,1.55vw,28px);line-height:1.36}.ticket{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:14px;margin-top:24px;padding-top:16px;border-top:1px dashed var(--rule)}.ticket svg{width:100px;height:100px}.ticket b,.ticket small{display:block}.ticket small{font-size:14px;color:#425f50}.art{width:100%;height:auto;max-height:68svh;display:block}.folio{justify-content:space-between;gap:10px;border-top:1px solid;padding-top:8px;font-size:.78rem}.nav{gap:8px}footer{min-height:77px;border-top:2px solid}.status{font:1rem Consolas,monospace}button{cursor:pointer;color:inherit;background:transparent;border:1px solid var(--ink);padding:9px 16px}button:last-child{background:var(--ink);color:var(--paper)}button:disabled{opacity:.35;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #bb326a;outline-offset:4px}h2{font:normal clamp(46px,6.6vw,112px)/1 Georgia,serif;letter-spacing:-.055em;max-width:15em}h2 em{color:#a12759}.spread{grid-template-columns:1fr 1fr;align-items:center;gap:6%}.spread h2{margin:20px 0}.sheet{padding:clamp(24px,3vw,54px);background:#dce7d7;border-top:6px solid var(--green);box-shadow:8px 8px 0 #c6d6c3;transform:rotate(1deg)}.sheet p,.steps p{max-width:40em}.sheet article,.steps article{border-top:1px solid var(--rule);padding:16px 0}.sheet .label{margin-bottom:20px}.sheet h3,.steps h3{font:normal clamp(27px,2.4vw,48px)/1.15 Georgia;margin-bottom:8px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw}.steps article{border-top:4px solid var(--green)}.steps article:last-child{border-color:var(--pink)}.analysis{background:var(--ink);color:var(--paper);padding:clamp(20px,3vw,50px)}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #749482;padding:14px 0}th:first-child,td:first-child{text-align:left}th{font-size:14px;color:#def3dd}.analysis strong{color:var(--pink)}.analysis p{margin-top:20px}.more{margin-top:20px}body:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:3;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' filter='url(%23n)' d='M0 0h170v170H0z'/%3E%3C/svg%3E")}
 @media(max-width:760px){header{min-height:57px}.season{font-size:.72rem}.cover,.spread,.steps{grid-template-columns:1fr}.cover{gap:22px}section{min-height:calc(100svh - 130px);gap:20px}.art{max-height:45svh}.cover figure{grid-row:2}.ticket{margin-top:16px;padding-top:10px}.ticket svg{width:86px;height:86px}h1{font-size:clamp(70px,17vw,124px);margin:18px 0}h1 br{display:none}h1 em{display:inline}footer{min-height:68px}.status{font-size:14px}button{padding:8px 10px}.steps{gap:0}.spread{gap:24px}.folio{font-size:.7rem}}
 @media(min-width:761px) and (max-height:670px){h1{font-size:80px}.ticket svg{width:82px;height:82px}.ticket{margin-top:10px}.art{max-height:71vh}section{padding:18px 0}}
 .exhibit{overflow-x:auto;background:var(--ink);color:var(--paper);padding:clamp(16px,2.4vw,36px)}.exhibit caption{text-align:left;padding-bottom:14px;color:#d4ead4}.exhibit td,.exhibit th{padding:10px 8px}.exhibit strong{color:var(--pink)}.exhibit td:first-child{width:37%}.exhibit th{line-height:1.2}.exhibit td{line-height:1.3}#funnel .lede,#benchmarks .lede{max-width:60em}@media(max-width:760px){.exhibit{max-width:100%;min-width:0}.exhibit table{min-width:520px}#funnel,#benchmarks{grid-template-columns:minmax(0,1fr)}}
+
+.garland { position: relative; height: 35px; margin-inline: 5px; pointer-events: none; }
+.garland::before {
+  content: "";
+  position: absolute;
+  inset: -35px 0 auto;
+  height: 53px;
+  border-bottom: 2px solid #d49771;
+  border-radius: 0 0 50% 50%;
+  opacity: .8;
+}
+.poster-garland { position: absolute; inset: 0 13px auto; }
+.bulb {
+  position: absolute;
+  left: var(--x);
+  top: var(--sag);
+  width: 9px;
+  height: 13px;
+  transform: translateX(-50%) rotate(var(--angle));
+  border-radius: 45% 45% 55% 55%;
+  background: var(--lamp);
+  box-shadow: inset 0 2px 3px #fff9, 0 0 9px var(--lamp), 0 0 22px var(--lamp);
+}
+.bulb::before { content: ""; position: absolute; inset: -3px 1px auto; height: 4px; background: #9c6552; border-radius: 2px; }
+.bulb:nth-child(3n) { animation: glow 3.8s var(--delay) ease-in-out infinite alternate; }
+.poster-garland .bulb { width: 6px; height: 9px; }
+@keyframes glow { from { opacity: .56; } to { opacity: 1; } }
+
+.snowfall { position: fixed; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; }
+.flake {
+  position: absolute;
+  top: -12px;
+  left: var(--x);
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: #fff6ed;
+  opacity: var(--opacity);
+  animation: fall var(--speed) var(--delay) linear infinite;
+}
+@keyframes fall {
+  from { transform: translate3d(0, -12px, 0); }
+  to { transform: translate3d(var(--drift), calc(100vh + 24px), 0); }
+}
+
+body {
+  color: #f5f4e9;
+  background: radial-gradient(ellipse at 68% 12%, #17664c 0, #104332 40%, transparent 78%), #092d23;
+  background-attachment: fixed;
+}
+header, footer { border-color: #83aa8e; }
+header { border-bottom-width: 1px; }
+.mark { color: #afeaba; }
+.season i { background: repeating-linear-gradient(130deg, #a8eab0 0 3px, transparent 3px 6px); }
+.tag { color: var(--ink); }
+h2 em { color: #ffacc7; }
+.ticket small { color: #d3e6d6; }
+.sheet { color: var(--ink); }
+.analysis, .exhibit { border: 1px solid #6b977f; }
+.steps article { border-color: #a8eab0; }
+.nav button { border-color: #83aa8e; }
+.nav button:last-child { background: #d6edce; color: var(--ink); }
+.cover figure { position: relative; }
+.poster-garland { inset: 5px 16px auto; }
+.flake { opacity: calc(var(--opacity) * .65); }
+section { min-height: calc(100svh - 188px); }
+@media (max-width: 760px) {
+  section { min-height: calc(100svh - 165px); }
+  .deck-garland > .bulb:nth-child(even), .flake:nth-child(even) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowfall { display: none; }
+  .bulb:nth-child(3n) { animation: none; }
+}
 </style></head>
-<body><main><header><span class="brand"><span class="mark" aria-hidden="true">✳</span>WatchTower</span><span class="season"><i></i>Зимний выпуск / 26–27</span></header>
+<body><div class="snowfall" aria-hidden="true"></div><main><header><span class="brand"><span class="mark" aria-hidden="true">✳</span>WatchTower</span><span class="season"><i></i>Зимний выпуск / 26–27</span></header>
+<div class="garland deck-garland" aria-hidden="true"></div>
 <section class="cover" id="cover"><div><span class="tag">Новогодний питч</span><h1>Watch<br><em>Tower</em></h1><p class="lede">Что происходит с рекламной кампанией? Собираем данные, находим изменения и решаем, что проверить дальше.</p><a class="ticket" href="https://luspi1.github.io/watchtower-pitch/"><svg aria-label="QR-код презентации" viewBox="0 0 37 37" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="#083e2d" d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM15 6h1v1h-1zM17 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM12 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM24 11h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM26 12h1v1h-1zM29 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM6 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM18 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM32 13h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM26 14h1v1h-1zM27 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM32 15h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM21 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM6 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM14 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM30 17h1v1h-1zM31 17h1v1h-1zM32 17h1v1h-1zM4 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM15 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM8 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM20 19h1v1h-1zM28 19h1v1h-1zM31 19h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM31 20h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM8 21h1v1h-1zM14 21h1v1h-1zM19 21h1v1h-1zM24 21h1v1h-1zM27 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM31 21h1v1h-1zM4 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM16 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM30 22h1v1h-1zM7 23h1v1h-1zM11 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM26 23h1v1h-1zM30 23h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM29 24h1v1h-1zM30 24h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM14 25h1v1h-1zM17 25h1v1h-1zM20 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM32 25h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM32 28h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM18 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM25 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM12 30h1v1h-1zM13 30h1v1h-1zM16 30h1v1h-1zM17 30h1v1h-1zM18 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM23 30h1v1h-1zM24 30h1v1h-1zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM15 31h1v1h-1zM18 31h1v1h-1zM19 31h1v1h-1zM24 31h1v1h-1zM28 31h1v1h-1zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM13 32h1v1h-1zM15 32h1v1h-1zM17 32h1v1h-1zM19 32h1v1h-1zM22 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM26 32h1v1h-1zM28 32h1v1h-1zM31 32h1v1h-1z"/></svg><span><b>Открыть на телефоне</b><small>Наведите камеру на QR-код</small></span></a></div>
 <figure><svg class="art" role="img" aria-label="Новогодний плакат WatchTower. Розовый ёлочный шар с логотипом среди хвойных ветвей и золотых звёзд" viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg"><defs>
 <radialGradient id="sky" cx=".49" cy=".38" r=".8"><stop stop-color="#146247"/><stop offset="1" stop-color="#062e25"/></radialGradient>
@@ -20,7 +95,7 @@
 <g fill="none" stroke="#fff3e1" stroke-linecap="round"><path d="M151 209q19-39 49-53" stroke-width="4" opacity=".85"/><path d="M148 219l-2 6" stroke-width="3"/><path d="M327 368q28-16 42-46" opacity=".8"/></g>
 <g fill="#153d32" text-anchor="middle"><text x="260" y="240" font-family="Georgia,serif" font-size="46">✳</text><text x="260" y="285" font-family="Georgia,serif" font-size="46" letter-spacing="-3">Watch<tspan font-style="italic">Tower</tspan></text><path d="M226 301h29m10 0h29" fill="none" stroke="currentColor"/><circle cx="260" cy="301" r="1.8"/></g>
 <use href="#gleam" transform="translate(95 170)"/><use href="#gleam" transform="translate(419 191) scale(1.3)"/><use href="#gleam" transform="translate(85 332) scale(.8)"/><use href="#gleam" transform="translate(421 367)"/><use href="#gleam" transform="translate(326 86) scale(.65)"/>
-<g text-anchor="middle" fill="#f3e7c1"><text x="260" y="461" font-family="Georgia,serif" font-style="italic" font-size="32">С Новым годом!</text><path d="M85 451h49m252 0h49" stroke="#d4c897"/></g></svg><figcaption class="folio"><span>Новогодняя открытка</span><span>Декабрь 2026</span></figcaption></figure></section>
+<g text-anchor="middle" fill="#f3e7c1"><text x="260" y="461" font-family="Georgia,serif" font-style="italic" font-size="32">С Новым годом!</text><path d="M85 451h49m252 0h49" stroke="#d4c897"/></g></svg><div class="garland poster-garland" aria-hidden="true"></div><figcaption class="folio"><span>Новогодняя открытка</span><span>Декабрь 2026</span></figcaption></figure></section>
 <section class="spread" id="problem" hidden><div><span class="label">Проблема</span><h2>Планёрка через <em>пять минут.</em> Где цифры?</h2><p class="lede">Маркетолог видит рост расходов. Чтобы понять, что изменилось, ему нужны данные из трёх мест.</p></div><div class="sheet"><p class="label">К разбору кампании</p><article><h3>Рекламный кабинет</h3><p>Сколько потратили на каждую кампанию?</p></article><article><h3>Система аналитики</h3><p>Сколько посетителей оставили заявку?</p></article><article><h3>CRM</h3><p>Какие заявки отдел продаж принял в работу?</p></article></div></section>
 <section id="proposal" hidden><span class="label">Предложение</span><h2>Одна кампания. <em>Общая сводка.</em></h2><p class="lede">Таким мы видим разбор кампании в WatchTower.</p><div class="steps"><article><h3>Собрать</h3><p>Свести выгрузки по кампании и периоду. Сразу показать, за какие дни данных ещё нет.</p></article><article><h3>Сопоставить</h3><p>Поставить рядом расходы и принятые заявки. Сравнить стоимость заявки за две недели.</p></article><article><h3>Объяснить</h3><p>Выделить кампанию с самым заметным изменением и сформулировать вопрос для проверки.</p></article></div></section>
 <section class="spread" id="example" hidden><div><span class="tag">Условный пример</span><h2>Заявка стала <em>дороже.</em> Почему?</h2><p class="lede">Бюджет прежний, а принятых заявок меньше. Первым делом сверим даты обновления CRM за обе недели.</p></div><div class="analysis"><p class="label">Кампания «Зимний каталог»</p><table><thead><tr><th>Метрика</th><th>Нед. 1</th><th>Нед. 2</th></tr></thead><tbody><tr><td>Расходы</td><td>60 000 ₽</td><td>60 000 ₽</td></tr><tr><td>Принятые заявки</td><td>60</td><td>48</td></tr><tr><td>Цена заявки</td><td>1 000 ₽</td><td><strong>1 250 ₽</strong></td></tr></tbody></table><p>Стоимость принятой заявки выросла на <strong>25%</strong>.</p></div></section>
@@ -40,6 +115,38 @@
 <section class="spread" id="catalog" hidden><div><span class="label">Из обсуждения продукта</span><h2>Что входит <em>в раздел?</em></h2><p class="lede">На разборе эквайринга участники ожидали найти сервисы для молодых предпринимателей. В открытом перечне они увидели только сервисы «Эрбидос».</p></div><div class="sheet"><p class="label">Предложение для каталога</p><article><h3>Развести аудитории</h3><p>Предусмотреть два входа: «Для бизнеса (B2B)» и «Для частных клиентов (B2C)».</p></article><article><h3>Уточнить названия</h3><p>Внутри направления назвать каждый раздел по доступным в нём продуктам. Для эквайринга показать, какие услуги можно подключить.</p></article></div></section>
 <footer><span class="status" aria-live="polite"></span><nav class="nav" aria-label="Листание слайдов"><button id="back">Назад</button><button id="next">Далее</button></nav></footer></main>
 <script>
+const lampColors = ['#ffd28b', '#ff8db4', '#fff4d8', '#a8eab0'];
+
+document.querySelectorAll('.garland').forEach((strand, strandIndex) => {
+  const count = strandIndex === 0 ? 27 : 13;
+  for (let index = 0; index < count; index++) {
+    const position = index / (count - 1);
+    const bulb = document.createElement('span');
+    bulb.className = 'bulb';
+    bulb.style.setProperty('--x', position * 100 + '%');
+    bulb.style.setProperty('--sag', 72 * position * (1 - position) + 'px');
+    bulb.style.setProperty('--angle', (position - .5) * 55 + 'deg');
+    bulb.style.setProperty('--lamp', lampColors[index % lampColors.length]);
+    bulb.style.setProperty('--delay', -(index % 7) * .52 + 's');
+    strand.append(bulb);
+  }
+});
+
+const snowfall = document.querySelector('.snowfall');
+for (let index = 0; index < 48; index++) {
+  const flake = document.createElement('span');
+  flake.className = 'flake';
+  flake.style.setProperty('--x', Math.random() * 100 + '%');
+  flake.style.setProperty('--size', 1.5 + Math.random() * 4 + 'px');
+  flake.style.setProperty('--opacity', .18 + Math.random() * .57);
+  const duration = 9 + Math.random() * 13;
+  flake.style.setProperty('--speed', duration + 's');
+  flake.style.setProperty('--delay', -Math.random() * duration + 's');
+  flake.style.setProperty('--drift', Math.random() * 110 - 55 + 'px');
+  snowfall.append(flake);
+}
+
+
 const slides=[...document.querySelectorAll('main>section')], names=['Обложка','Проблема','Предложение','Пример','Воронка','Бенчмарки','Каталог'];let current=0;
 const back=document.querySelector('#back'),next=document.querySelector('#next');
 function show(){current=Math.max(0,slides.findIndex(s=>s.id===location.hash.slice(1)));slides.forEach((s,i)=>s.hidden=i!==current);document.querySelector('.status').textContent=(current+1)+' / '+slides.length+' · '+names[current];back.disabled=current===0;next.textContent=current===slides.length-1?'На обложку':'Далее';window.scrollTo(0,0)}
